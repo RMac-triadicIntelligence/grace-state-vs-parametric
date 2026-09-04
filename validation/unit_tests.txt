@@ -1,0 +1,11 @@
+test_basal_production_moves_the_origin (test_model.ModelTests.test_basal_production_moves_the_origin) ... ok
+test_closed_threshold_can_be_visited_in_open_candidate (test_model.ModelTests.test_closed_threshold_can_be_visited_in_open_candidate) ... ok
+test_existing_results_are_not_overwritten (test_model.ModelTests.test_existing_results_are_not_overwritten) ... ok
+test_open_threshold_can_be_visited_in_closed_candidate (test_model.ModelTests.test_open_threshold_can_be_visited_in_closed_candidate) ... ok
+test_origin_is_fixed_without_basal_production (test_model.ModelTests.test_origin_is_fixed_without_basal_production) ... ok
+test_rk4_refinement_agrees_for_short_trajectories (test_model.ModelTests.test_rk4_refinement_agrees_for_short_trajectories) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.058s
+
+OK

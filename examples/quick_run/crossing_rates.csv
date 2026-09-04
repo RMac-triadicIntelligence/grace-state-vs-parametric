@@ -1,0 +1,17 @@
+arm,description,k,target,noise,runs,horizon,hits,fraction
+P1,"closed -> open, barrier candidate",0.5,open,0.01,4,25.0,0,0.0
+P1,"closed -> open, barrier candidate",0.5,open,0.03,4,25.0,0,0.0
+P1,"closed -> open, barrier candidate",0.5,open,0.05,4,25.0,2,0.5
+P1,"closed -> open, barrier candidate",0.5,open,0.1,4,25.0,4,1.0
+P2,"closed -> open, closed candidate",2.0,open,0.01,4,25.0,0,0.0
+P2,"closed -> open, closed candidate",2.0,open,0.03,4,25.0,0,0.0
+P2,"closed -> open, closed candidate",2.0,open,0.05,4,25.0,0,0.0
+P2,"closed -> open, closed candidate",2.0,open,0.1,4,25.0,0,0.0
+P3,"open -> closed, unchanged field",0.5,closed,0.01,4,25.0,0,0.0
+P3,"open -> closed, unchanged field",0.5,closed,0.03,4,25.0,0,0.0
+P3,"open -> closed, unchanged field",0.5,closed,0.05,4,25.0,0,0.0
+P3,"open -> closed, unchanged field",0.5,closed,0.1,4,25.0,0,0.0
+P4,"open -> closed, open candidate",0.2,closed,0.01,4,25.0,0,0.0
+P4,"open -> closed, open candidate",0.2,closed,0.03,4,25.0,0,0.0
+P4,"open -> closed, open candidate",0.2,closed,0.05,4,25.0,0,0.0
+P4,"open -> closed, open candidate",0.2,closed,0.1,4,25.0,0,0.0

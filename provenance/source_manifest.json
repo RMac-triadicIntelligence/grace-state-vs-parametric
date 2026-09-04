@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "assembly_date": "2026-09-02",
+  "note": "Original source bytes unchanged; filename normalized for imports. Added runner and documentation are separate.",
+  "uploaded_name": "grace state vs parametric(1).py",
+  "repository_path": "grace_state_vs_parametric.py",
+  "bytes": 14002,
+  "sha256": "b28a74db31a16cb708604c895054bbe8419425d84f23b06513d36cc413067fc6"
+}

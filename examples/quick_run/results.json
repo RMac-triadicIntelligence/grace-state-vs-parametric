@@ -1,0 +1,279 @@
+{
+  "mode": "quick",
+  "scope": "Reduced workflow check",
+  "source_sha256": "b28a74db31a16cb708604c895054bbe8419425d84f23b06513d36cc413067fc6",
+  "seed": 20260808,
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "configuration": {
+    "k_values": [
+      0.2,
+      0.5,
+      2.0
+    ],
+    "grid": 3,
+    "scan_horizon": 50.0,
+    "scan_dt": 0.05,
+    "noise_runs": 4,
+    "noise_horizon": 25.0,
+    "noise_dt": 0.01,
+    "noise_levels": [
+      0.01,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "deterministic_horizon": 100.0,
+    "intervention_time": 25.0,
+    "deterministic_dt": 0.01,
+    "gamma": 10.0,
+    "hill_n": 6,
+    "beta": 0.2,
+    "delta": 0.2,
+    "alpha": 0.01,
+    "open_threshold": 0.6,
+    "closed_threshold": 0.3
+  },
+  "basin_scan": [
+    {
+      "k": 0.2,
+      "sampled_terminal_labels": [
+        "open"
+      ]
+    },
+    {
+      "k": 0.5,
+      "sampled_terminal_labels": [
+        "closed",
+        "open"
+      ]
+    },
+    {
+      "k": 2.0,
+      "sampled_terminal_labels": [
+        "closed"
+      ]
+    }
+  ],
+  "deterministic_arms": {
+    "A0 original, alpha=0, no intervention": {
+      "final_state": [
+        4.1572228093950177e-10,
+        2.8353543745343023e-10
+      ],
+      "classification": "closed"
+    },
+    "A  control, no intervention": {
+      "final_state": [
+        0.050047770845267694,
+        0.05004777076182521
+      ],
+      "classification": "closed"
+    },
+    "B  STATE grace (r += 0.5)": {
+      "final_state": [
+        0.981052607729488,
+        0.981052607729488
+      ],
+      "classification": "open"
+    },
+    "C  PARAMETRIC grace (k 0.5 -> 0.2)": {
+      "final_state": [
+        0.9813712406433304,
+        0.9813712406433304
+      ],
+      "classification": "open"
+    },
+    "D  PARAMETRIC grace (k 2.0 -> 0.2)": {
+      "final_state": [
+        0.9813712406433304,
+        0.9813712406433304
+      ],
+      "classification": "open"
+    }
+  },
+  "noise_trials": [
+    {
+      "arm": "P1",
+      "description": "closed -> open, barrier candidate",
+      "k": 0.5,
+      "target": "open",
+      "noise": 0.01,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P1",
+      "description": "closed -> open, barrier candidate",
+      "k": 0.5,
+      "target": "open",
+      "noise": 0.03,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P1",
+      "description": "closed -> open, barrier candidate",
+      "k": 0.5,
+      "target": "open",
+      "noise": 0.05,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 2,
+      "fraction": 0.5
+    },
+    {
+      "arm": "P1",
+      "description": "closed -> open, barrier candidate",
+      "k": 0.5,
+      "target": "open",
+      "noise": 0.1,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 4,
+      "fraction": 1.0
+    },
+    {
+      "arm": "P2",
+      "description": "closed -> open, closed candidate",
+      "k": 2.0,
+      "target": "open",
+      "noise": 0.01,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P2",
+      "description": "closed -> open, closed candidate",
+      "k": 2.0,
+      "target": "open",
+      "noise": 0.03,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P2",
+      "description": "closed -> open, closed candidate",
+      "k": 2.0,
+      "target": "open",
+      "noise": 0.05,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P2",
+      "description": "closed -> open, closed candidate",
+      "k": 2.0,
+      "target": "open",
+      "noise": 0.1,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P3",
+      "description": "open -> closed, unchanged field",
+      "k": 0.5,
+      "target": "closed",
+      "noise": 0.01,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P3",
+      "description": "open -> closed, unchanged field",
+      "k": 0.5,
+      "target": "closed",
+      "noise": 0.03,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P3",
+      "description": "open -> closed, unchanged field",
+      "k": 0.5,
+      "target": "closed",
+      "noise": 0.05,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P3",
+      "description": "open -> closed, unchanged field",
+      "k": 0.5,
+      "target": "closed",
+      "noise": 0.1,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P4",
+      "description": "open -> closed, open candidate",
+      "k": 0.2,
+      "target": "closed",
+      "noise": 0.01,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P4",
+      "description": "open -> closed, open candidate",
+      "k": 0.2,
+      "target": "closed",
+      "noise": 0.03,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P4",
+      "description": "open -> closed, open candidate",
+      "k": 0.2,
+      "target": "closed",
+      "noise": 0.05,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    },
+    {
+      "arm": "P4",
+      "description": "open -> closed, open candidate",
+      "k": 0.2,
+      "target": "closed",
+      "noise": 0.1,
+      "runs": 4,
+      "horizon": 25.0,
+      "hits": 0,
+      "fraction": 0.0
+    }
+  ],
+  "interpretation": "Threshold visits are finite-horizon observations. Deterministic attractors and stochastic reachability are different properties.",
+  "full_original_protocol_executed": false,
+  "elapsed_seconds": 8.281
+}

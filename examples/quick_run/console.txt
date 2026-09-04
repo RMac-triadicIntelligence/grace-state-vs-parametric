@@ -1,0 +1,51 @@
+MODE: QUICK
+Reduced workflow check. This does not run the original full statistical protocol.
+Zero observed visits in a finite sample do not prove unreachability.
+
+[1] QUICK SCAN: sampled terminal labels
+    k=0.2: ['open']
+    k=0.5: ['closed', 'open']
+    k=2.0: ['closed']
+
+[2] DETERMINISTIC ARMS  (start closed at (0.2, 0.1), intervene at t=25)
+    A0 original, alpha=0, no intervention      -> r=0.000 i=0.000  [closed]
+    A  control, no intervention                -> r=0.050 i=0.050  [closed]
+    B  STATE grace (r += 0.5)                  -> r=0.981 i=0.981  [open]
+    C  PARAMETRIC grace (k 0.5 -> 0.2)         -> r=0.981 i=0.981  [open]
+    D  PARAMETRIC grace (k 2.0 -> 0.2)         -> r=0.981 i=0.981  [open]
+
+[3] QUICK NOISE TRIALS: any threshold visit within the stated horizon
+
+    P1: closed -> open, barrier candidate
+      k = 0.5, horizon = 25.0, 4 runs per noise level
+      noise=0.010   reached 'open' in 0/4  (0%)
+      noise=0.030   reached 'open' in 0/4  (0%)
+      noise=0.050   reached 'open' in 2/4  (50%)
+      noise=0.100   reached 'open' in 4/4  (100%)
+
+    P2: closed -> open, closed candidate
+      k = 2.0, horizon = 25.0, 4 runs per noise level
+      noise=0.010   reached 'open' in 0/4  (0%)
+      noise=0.030   reached 'open' in 0/4  (0%)
+      noise=0.050   reached 'open' in 0/4  (0%)
+      noise=0.100   reached 'open' in 0/4  (0%)
+
+    P3: open -> closed, unchanged field
+      k = 0.5, horizon = 25.0, 4 runs per noise level
+      noise=0.010   reached 'closed' in 0/4  (0%)
+      noise=0.030   reached 'closed' in 0/4  (0%)
+      noise=0.050   reached 'closed' in 0/4  (0%)
+      noise=0.100   reached 'closed' in 0/4  (0%)
+
+    P4: open -> closed, open candidate
+      k = 0.2, horizon = 25.0, 4 runs per noise level
+      noise=0.010   reached 'closed' in 0/4  (0%)
+      noise=0.030   reached 'closed' in 0/4  (0%)
+      noise=0.050   reached 'closed' in 0/4  (0%)
+      noise=0.100   reached 'closed' in 0/4  (0%)
+
+Original P1-P4 verdict not evaluated in quick mode.
+
+    figure written to grace_state_vs_parametric.png
+
+Finished in 8.281 seconds. Results: /workspace/scratch/b5c8dc615342/grace-state-vs-parametric/examples/quick_run

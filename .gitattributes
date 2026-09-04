@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Preserve the uploaded source exactly on every platform.
+grace_state_vs_parametric.py -text
+*.png binary
