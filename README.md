@@ -163,11 +163,11 @@ The original upload and source hash are recorded in
 [provenance/source_manifest.json](provenance/source_manifest.json). Model
 changes belong in an explicit new version; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-No reuse license was supplied. The license choice remains open in
-[LICENSE_STATUS.md](LICENSE_STATUS.md).
+License status is recorded in [LICENSE_STATUS.md](LICENSE_STATUS.md).
 
 ## License
 
-Apache License 2.0 — see [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), and
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. Copies published before 2026-12-25 remain available under Apache-2.0 as published.
+See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), and
 [`LICENSE.md`](LICENSE.md). Soulshine holds copyright. The experiment source
 `grace_state_vs_parametric.py` is unchanged (hash in `provenance/`).
